@@ -1,0 +1,23 @@
+{
+  "name": "@onpath/sync-client",
+  "version": "0.1.0-rc.2",
+  "description": "Opt-in local sync payload preview and queue helpers for OnPath.",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "dependencies": {
+    "@onpath/core": "workspace:*",
+    "zod": "^4.4.3"
+  },
+  "scripts": {
+    "build": "tsc -b --pretty false",
+    "typecheck": "tsc -b --pretty false",
+    "lint": "eslint .",
+    "test": "vitest run"
+  }
+}

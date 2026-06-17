@@ -1,0 +1,33 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "composite": true,
+    "outDir": "dist",
+    "rootDir": "src",
+    "tsBuildInfoFile": "dist/tsconfig.tsbuildinfo"
+  },
+  "include": ["src/**/*.ts"],
+  "references": [
+    {
+      "path": "../adapters"
+    },
+    {
+      "path": "../core"
+    },
+    {
+      "path": "../detectors"
+    },
+    {
+      "path": "../event-store"
+    },
+    {
+      "path": "../file-watcher"
+    },
+    {
+      "path": "../policy-engine"
+    },
+    {
+      "path": "../reporter"
+    }
+  ]
+}

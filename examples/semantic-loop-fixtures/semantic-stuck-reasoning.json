@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "name": "semantic-stuck-reasoning",
+  "description": "Different commands keep validating the same auth assumption and fail with the same authorization symptom.",
+  "expected": {
+    "semanticStuck": true,
+    "reason": "The session repeatedly tries variants of the auth test without investigating the branch that returns 200 instead of 401."
+  },
+  "events": [
+    {
+      "id": "evt_sem_1",
+      "sessionId": "ses_semantic_stuck",
+      "type": "command.started",
+      "occurredAt": "2026-06-05T08:00:00.000Z",
+      "source": "terminal",
+      "version": 1,
+      "payload": {
+        "commandText": "pnpm test test/auth-status.test.mjs",
+        "normalizedCommand": "pnpm test test/auth-status.test.mjs",
+        "commandHash": "cmd_auth_1"
+      }
+    },
+    {
+      "id": "evt_sem_2",
+      "sessionId": "ses_semantic_stuck",
+      "type": "command.ended",
+      "occurredAt": "2026-06-05T08:00:04.000Z",
+      "source": "terminal",
+      "version": 1,
+      "payload": {
+        "commandHash": "cmd_auth_1",
+        "exitCode": 1,
+        "durationMs": 4000,
+        "outputSignature": "sig_auth_401_200",
+        "failureExcerpt": "Expected status 401, received 200"
+      }
+    },
+    {
+      "id": "evt_sem_3",
+      "sessionId": "ses_semantic_stuck",
+      "type": "command.started",
+      "occurredAt": "2026-06-05T08:01:00.000Z",
+      "source": "terminal",
+      "version": 1,
+      "payload": {
+        "commandText": "node test/auth-status.test.mjs --grep unauthorized",
+        "normalizedCommand": "node test/auth-status.test.mjs --grep unauthorized",
+        "commandHash": "cmd_auth_2"
+      }
+    },
+    {
+      "id": "evt_sem_4",
+      "sessionId": "ses_semantic_stuck",
+      "type": "command.ended",
+      "occurredAt": "2026-06-05T08:01:04.000Z",
+      "source": "terminal",
+      "version": 1,
+      "payload": {
+        "commandHash": "cmd_auth_2",
+        "exitCode": 1,
+        "durationMs": 4000,
+        "outputSignature": "sig_auth_401_200",
+        "failureExcerpt": "Expected unauthorized response, received success 200"
+      }
+    },
+    {
+      "id": "evt_sem_5",
+      "sessionId": "ses_semantic_stuck",
+      "type": "terminal.output",
+      "occurredAt": "2026-06-05T08:01:05.000Z",
+      "source": "terminal",
+      "version": 1,
+      "payload": {
+        "stream": "combined",
+        "text": "Auth status test still returns 200 when the unauthorized branch should return 401.",
+        "redacted": true,
+        "outputSignature": "sig_auth_terminal",
+        "excerpt": "Auth status test still returns 200 when the unauthorized branch should return 401."
+      }
+    }
+  ]
+}

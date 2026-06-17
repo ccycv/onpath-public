@@ -1,0 +1,10 @@
+{
+  "name": "onpath-stuck-loop-fixture",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic failing fixture for the OnPath Phase 3 POC demonstration.",
+  "scripts": {
+    "test": "node test/auth-status.test.mjs",
+    "stuck-agent": "node scripts/stuck-agent.mjs"
+  }
+}

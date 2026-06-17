@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "product": "onpath",
+  "version": "0.1.0-rc.1",
+  "runtime": {
+    "runtimeMode": "release-artifact",
+    "target": "darwin-arm64",
+    "remoteContacted": false
+  },
+  "redaction": {
+    "mode": "strict",
+    "rawIncluded": false,
+    "rawSqliteIncluded": false,
+    "rawTerminalIncluded": false,
+    "rawCommandIncluded": false,
+    "rawLocalPathsIncluded": false,
+    "sourceSnippetsIncluded": false
+  },
+  "status": {
+    "sessionCount": 2,
+    "findingCount": 3,
+    "latestSessionId": "ses_sample_001"
+  },
+  "consent": {
+    "explicitSupportConsent": true,
+    "reasonHash": "3e4f6a9b1c2d7081",
+    "supportBundleId": "sup_sample_001",
+    "confirmedAt": "2026-06-07T00:00:00.000Z"
+  },
+  "checks": [
+    {
+      "name": "node",
+      "status": "pass"
+    },
+    {
+      "name": "sqlite",
+      "status": "pass"
+    },
+    {
+      "name": "local-first",
+      "status": "pass"
+    }
+  ],
+  "mcp": {
+    "tools": ["codex", "claude", "cursor"],
+    "dryRunOnly": true,
+    "readOnly": true
+  },
+  "privacy": {
+    "ok": true,
+    "scanner": "onpath-support-bundle"
+  }
+}

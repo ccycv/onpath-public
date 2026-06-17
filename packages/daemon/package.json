@@ -1,0 +1,35 @@
+{
+  "name": "@onpath/daemon",
+  "version": "0.1.0-rc.2",
+  "description": "Project-scoped OnPath local daemon runtime.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "onpath-daemon": "./dist/server.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./server": {
+      "types": "./dist/server.d.ts",
+      "import": "./dist/server.js"
+    }
+  },
+  "dependencies": {
+    "@onpath/adapters": "workspace:*",
+    "@onpath/core": "workspace:*",
+    "@onpath/detectors": "workspace:*",
+    "@onpath/event-store": "workspace:*",
+    "@onpath/file-watcher": "workspace:*",
+    "@onpath/policy-engine": "workspace:*",
+    "@onpath/reporter": "workspace:*"
+  },
+  "scripts": {
+    "build": "tsc -b --pretty false",
+    "typecheck": "tsc -b --pretty false",
+    "lint": "eslint .",
+    "test": "vitest run"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "syncPreview": [
+    {
+      "schemaVersion": 1,
+      "payloadId": "payload_multi_finding_001",
+      "payloadClass": "finding-summary",
+      "sessionId": "ses_workspace_alpha_001",
+      "createdAt": "2026-06-06T00:23:00.000Z",
+      "sourceEventId": "evt_multi_finding_001",
+      "redactionMode": "strict",
+      "destination": "official-cloud",
+      "rawIncluded": false,
+      "findingId": "find_multi_001",
+      "detectorId": "repeated-failure-output",
+      "severity": "warning",
+      "confidence": 0.91,
+      "evidenceEventCount": 4,
+      "evidenceEventIdsHash": "42879f546ce31c97",
+      "titleHash": "998f34c75725afcb",
+      "summaryHash": "3ff92aa11eca28bc",
+      "recoveryPromptHash": "94ef8ca3e32fb2e1",
+      "attempts": 4,
+      "commandHash": "5b8f7bcbd9605f49",
+      "outputSignature": "89088d3ee8aa5271",
+      "remoteContacted": false
+    },
+    {
+      "schemaVersion": 1,
+      "payloadId": "payload_multi_finding_002",
+      "payloadClass": "finding-summary",
+      "sessionId": "ses_workspace_beta_001",
+      "createdAt": "2026-06-06T00:23:30.000Z",
+      "sourceEventId": "evt_multi_finding_002",
+      "redactionMode": "strict",
+      "destination": "official-cloud",
+      "rawIncluded": false,
+      "findingId": "find_multi_002",
+      "detectorId": "repeated-file-edit",
+      "severity": "warning",
+      "confidence": 0.88,
+      "evidenceEventCount": 5,
+      "evidenceEventIdsHash": "7b6b11dd62246a9a",
+      "titleHash": "675d1e3e1ac4f37e",
+      "summaryHash": "0dd2a6f0d3b7d5fd",
+      "recoveryPromptHash": "30c56dd971c31b8c",
+      "filePathHash": "65cfe997bf3ff14a",
+      "fileChangeCount": 5,
+      "remoteContacted": false
+    },
+    {
+      "schemaVersion": 1,
+      "payloadId": "payload_multi_policy_001",
+      "payloadClass": "policy-decision",
+      "sessionId": "ses_workspace_alpha_001",
+      "createdAt": "2026-06-06T00:23:40.000Z",
+      "sourceEventId": "evt_multi_policy_001",
+      "redactionMode": "strict",
+      "destination": "official-cloud",
+      "rawIncluded": false,
+      "decisionId": "dec_multi_001",
+      "ruleId": "team-pause",
+      "detectorId": "repeated-failure-output",
+      "findingId": "find_multi_001",
+      "action": "pause",
+      "policySource": "team",
+      "severity": "warning",
+      "summaryHash": "7eec2872e4aa0c12",
+      "requireReason": true
+    }
+  ],
+  "analyticsSummary": {
+    "schemaVersion": 1,
+    "generatedAt": "2026-06-06T00:24:00.000Z",
+    "privacyThreshold": 3,
+    "sourcePayloadCount": 3,
+    "retainedPayloadCount": 3,
+    "deletedSessionCount": 0,
+    "sessionsMonitored": {
+      "key": "sessions-monitored",
+      "count": 3,
+      "suppressed": false
+    },
+    "findingsByDetector": [
+      {
+        "key": "repeated-failure-output",
+        "count": 3,
+        "suppressed": false
+      },
+      {
+        "key": "repeated-file-edit",
+        "count": 3,
+        "suppressed": false
+      }
+    ],
+    "findingsBySeverity": [
+      {
+        "key": "warning",
+        "count": 6,
+        "suppressed": false
+      }
+    ],
+    "repeatedCommandFamilies": [
+      {
+        "key": "5b8f7bcbd9605f49",
+        "commandHash": "5b8f7bcbd9605f49",
+        "count": 3,
+        "attempts": 12,
+        "suppressed": false
+      }
+    ],
+    "policyActions": [
+      {
+        "key": "pause",
+        "count": 3,
+        "suppressed": false
+      }
+    ],
+    "stuckLoopRate": {
+      "sessionCount": 3,
+      "stuckSessionCount": 3,
+      "rate": 1,
+      "suppressed": false
+    },
+    "interventionsByAction": [],
+    "interventionResolutions": [],
+    "blockedSessions": {
+      "key": "blocked-sessions",
+      "count": 0,
+      "suppressed": true
+    },
+    "sessionsSavedByDetector": []
+  },
+  "supportBundle": null
+}

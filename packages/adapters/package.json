@@ -1,0 +1,23 @@
+{
+  "name": "@onpath/adapters",
+  "version": "0.1.0-rc.2",
+  "description": "Agent command detection and identified adapter boundaries for OnPath.",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "dependencies": {
+    "@onpath/core": "workspace:*",
+    "@onpath/terminal-wrapper": "workspace:*"
+  },
+  "scripts": {
+    "build": "tsc -b --pretty false",
+    "typecheck": "tsc -b --pretty false",
+    "lint": "eslint .",
+    "test": "vitest run"
+  }
+}

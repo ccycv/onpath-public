@@ -1,0 +1,22 @@
+{
+  "name": "@onpath/detectors",
+  "version": "0.1.0-rc.2",
+  "description": "Future deterministic detector contract and engine boundary.",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "dependencies": {
+    "@onpath/core": "workspace:*"
+  },
+  "scripts": {
+    "build": "tsc -b --pretty false",
+    "typecheck": "tsc -b --pretty false",
+    "lint": "eslint .",
+    "test": "vitest run"
+  }
+}

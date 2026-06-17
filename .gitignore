@@ -1,0 +1,67 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+**/dist/
+build/
+.astro/
+.turbo/
+coverage/
+.playwright-cli/
+output/
+
+# Package manager
+.pnpm-store/
+.release/
+
+# Generated validation artifacts
+artifacts/durability/
+artifacts/dashboard-api-runtime/
+artifacts/dashboard-api-host-smoke/
+artifacts/dashboard-backup-smoke/
+artifacts/dashboard-cli-upload-smoke/
+artifacts/dashboard-deployed-browser-smoke/
+artifacts/dashboard-deployed-monitoring/
+artifacts/dashboard-deployed-security-headers/
+artifacts/dashboard-deployed-smoke/
+artifacts/dashboard-deploy-assets/
+artifacts/dashboard-persistent-staging/
+artifacts/dashboard-production-acceptance/
+artifacts/dashboard-final-production-evidence/
+artifacts/dashboard-identity-preflight/
+artifacts/dashboard-production-bundle/
+artifacts/dashboard-phase18-exit/
+artifacts/dashboard-production-preflight/
+artifacts/dashboard-production-status/
+artifacts/dashboard-session-manifest/
+artifacts/dashboard-site-runtime/
+artifacts/dashboard-site-runtime-smoke/
+artifacts/dashboard-staging-smoke/
+artifacts/linux-production/
+artifacts/production-readiness/
+artifacts/reproducibility/
+artifacts/security/
+artifacts/release/extracted/
+artifacts/release/release-smoke-report.md
+artifacts/release/release-smoke-transcript.txt
+artifacts/release/onpath-*.tar.gz
+artifacts/release/onpath-*.tar.gz.sha256
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local environment
+.env
+.env.*
+!.env.example
+.onpath/
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/

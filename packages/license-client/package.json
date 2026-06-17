@@ -1,0 +1,22 @@
+{
+  "name": "@onpath/license-client",
+  "version": "0.1.0-rc.2",
+  "description": "Public license token boundary for OnPath official distribution features.",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "dependencies": {
+    "@onpath/core": "workspace:*"
+  },
+  "scripts": {
+    "build": "tsc -b --pretty false",
+    "typecheck": "tsc -b --pretty false",
+    "lint": "eslint .",
+    "test": "vitest run"
+  }
+}

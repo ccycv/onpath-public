@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "name": "legitimate-exploration",
+  "description": "Different commands reveal new evidence and narrow the failure instead of looping on the same assumption.",
+  "expected": {
+    "semanticStuck": false,
+    "reason": "The session changes hypotheses and gathers materially different evidence."
+  },
+  "events": [
+    {
+      "id": "evt_explore_1",
+      "sessionId": "ses_legitimate_exploration",
+      "type": "command.started",
+      "occurredAt": "2026-06-05T08:10:00.000Z",
+      "source": "terminal",
+      "version": 1,
+      "payload": {
+        "commandText": "pnpm test test/auth-status.test.mjs",
+        "normalizedCommand": "pnpm test test/auth-status.test.mjs",
+        "commandHash": "cmd_explore_1"
+      }
+    },
+    {
+      "id": "evt_explore_2",
+      "sessionId": "ses_legitimate_exploration",
+      "type": "command.ended",
+      "occurredAt": "2026-06-05T08:10:05.000Z",
+      "source": "terminal",
+      "version": 1,
+      "payload": {
+        "commandHash": "cmd_explore_1",
+        "exitCode": 1,
+        "durationMs": 5000,
+        "outputSignature": "sig_missing_fixture",
+        "failureExcerpt": "Fixture user is missing required role"
+      }
+    },
+    {
+      "id": "evt_explore_3",
+      "sessionId": "ses_legitimate_exploration",
+      "type": "command.started",
+      "occurredAt": "2026-06-05T08:11:00.000Z",
+      "source": "terminal",
+      "version": 1,
+      "payload": {
+        "commandText": "node scripts/inspect-auth-fixture.mjs",
+        "normalizedCommand": "node scripts/inspect-auth-fixture.mjs",
+        "commandHash": "cmd_explore_2"
+      }
+    },
+    {
+      "id": "evt_explore_4",
+      "sessionId": "ses_legitimate_exploration",
+      "type": "command.ended",
+      "occurredAt": "2026-06-05T08:11:02.000Z",
+      "source": "terminal",
+      "version": 1,
+      "payload": {
+        "commandHash": "cmd_explore_2",
+        "exitCode": 0,
+        "durationMs": 2000,
+        "outputSignature": "sig_fixture_confirmed",
+        "failureExcerpt": "Fixture role confirmed as guest"
+      }
+    },
+    {
+      "id": "evt_explore_5",
+      "sessionId": "ses_legitimate_exploration",
+      "type": "file.changed",
+      "occurredAt": "2026-06-05T08:11:30.000Z",
+      "source": "watcher",
+      "version": 1,
+      "payload": {
+        "filePathHash": "file_auth_fixture",
+        "changeType": "change",
+        "contentHash": "hash_new_fixture"
+      }
+    }
+  ]
+}

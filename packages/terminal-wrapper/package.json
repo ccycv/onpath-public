@@ -1,0 +1,23 @@
+{
+  "name": "@onpath/terminal-wrapper",
+  "version": "0.1.0-rc.2",
+  "description": "Future generic terminal wrapper boundary.",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "dependencies": {
+    "@onpath/core": "workspace:*",
+    "node-pty": "npm:@homebridge/node-pty-prebuilt-multiarch@^0.13.1"
+  },
+  "scripts": {
+    "build": "tsc -b --pretty false",
+    "typecheck": "tsc -b --pretty false",
+    "lint": "eslint .",
+    "test": "vitest run"
+  }
+}

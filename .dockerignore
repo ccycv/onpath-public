@@ -1,0 +1,16 @@
+.git
+.github
+.release
+.DS_Store
+artifacts
+coverage
+dist
+node_modules
+**/dist
+**/node_modules
+*.log
+*.tgz
+*.tar.gz
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal

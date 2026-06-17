@@ -1,0 +1,54 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "composite": true,
+    "outDir": "dist",
+    "rootDir": "src",
+    "tsBuildInfoFile": "dist/tsconfig.tsbuildinfo"
+  },
+  "include": ["src/**/*.ts"],
+  "references": [
+    {
+      "path": "../adapters"
+    },
+    {
+      "path": "../analytics"
+    },
+    {
+      "path": "../cloud-client"
+    },
+    {
+      "path": "../core"
+    },
+    {
+      "path": "../daemon"
+    },
+    {
+      "path": "../detectors"
+    },
+    {
+      "path": "../event-store"
+    },
+    {
+      "path": "../file-watcher"
+    },
+    {
+      "path": "../ide-extension"
+    },
+    {
+      "path": "../license-client"
+    },
+    {
+      "path": "../policy-engine"
+    },
+    {
+      "path": "../reporter"
+    },
+    {
+      "path": "../sync-client"
+    },
+    {
+      "path": "../terminal-wrapper"
+    }
+  ]
+}

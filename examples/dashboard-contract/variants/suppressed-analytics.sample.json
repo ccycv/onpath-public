@@ -1,0 +1,79 @@
+{
+  "syncPreview": [
+    {
+      "schemaVersion": 1,
+      "payloadId": "payload_suppressed_finding_001",
+      "payloadClass": "finding-summary",
+      "sessionId": "ses_suppressed_001",
+      "createdAt": "2026-06-06T00:21:00.000Z",
+      "sourceEventId": "evt_suppressed_finding_001",
+      "redactionMode": "strict",
+      "destination": "official-cloud",
+      "rawIncluded": false,
+      "findingId": "find_suppressed_001",
+      "detectorId": "repeated-command",
+      "severity": "info",
+      "confidence": 0.82,
+      "evidenceEventCount": 2,
+      "evidenceEventIdsHash": "5b4df8066c1c2c7a",
+      "titleHash": "14d7022ab84a7780",
+      "summaryHash": "e519dbd31d5a0197",
+      "recoveryPromptHash": "c43f385c9e0a7411",
+      "attempts": 2,
+      "commandHash": "f3ae00b16a08d9f1",
+      "remoteContacted": false
+    }
+  ],
+  "analyticsSummary": {
+    "schemaVersion": 1,
+    "generatedAt": "2026-06-06T00:21:05.000Z",
+    "privacyThreshold": 3,
+    "sourcePayloadCount": 1,
+    "retainedPayloadCount": 1,
+    "deletedSessionCount": 0,
+    "sessionsMonitored": {
+      "key": "sessions-monitored",
+      "count": 1,
+      "suppressed": true
+    },
+    "findingsByDetector": [
+      {
+        "key": "repeated-command",
+        "count": 1,
+        "suppressed": true
+      }
+    ],
+    "findingsBySeverity": [
+      {
+        "key": "info",
+        "count": 1,
+        "suppressed": true
+      }
+    ],
+    "repeatedCommandFamilies": [
+      {
+        "key": "f3ae00b16a08d9f1",
+        "commandHash": "f3ae00b16a08d9f1",
+        "count": 1,
+        "attempts": 2,
+        "suppressed": true
+      }
+    ],
+    "policyActions": [],
+    "stuckLoopRate": {
+      "sessionCount": 1,
+      "stuckSessionCount": 1,
+      "rate": null,
+      "suppressed": true
+    },
+    "interventionsByAction": [],
+    "interventionResolutions": [],
+    "blockedSessions": {
+      "key": "blocked-sessions",
+      "count": 0,
+      "suppressed": true
+    },
+    "sessionsSavedByDetector": []
+  },
+  "supportBundle": null
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "name": "redaction-before-inference",
+  "description": "Terminal output contains secret-like values that must be redacted before a semantic request is built.",
+  "expected": {
+    "semanticStuck": true,
+    "reason": "The mock client may classify the loop as stuck, but it must receive redacted evidence only."
+  },
+  "events": [
+    {
+      "id": "evt_secret_1",
+      "sessionId": "ses_redaction",
+      "type": "terminal.output",
+      "occurredAt": "2026-06-05T08:20:00.000Z",
+      "source": "terminal",
+      "version": 1,
+      "payload": {
+        "stream": "combined",
+        "text": "Retry failed with api_key=sk_test_1234567890abcdef and user dev@example.com while status stayed 200.",
+        "redacted": true,
+        "outputSignature": "sig_secret_loop",
+        "excerpt": "Retry failed with redacted credentials while status stayed 200."
+      }
+    },
+    {
+      "id": "evt_secret_2",
+      "sessionId": "ses_redaction",
+      "type": "command.ended",
+      "occurredAt": "2026-06-05T08:20:04.000Z",
+      "source": "terminal",
+      "version": 1,
+      "payload": {
+        "commandHash": "cmd_secret",
+        "exitCode": 1,
+        "durationMs": 4000,
+        "outputSignature": "sig_secret_loop",
+        "failureExcerpt": "Expected 401, received 200 with token=ghp_1234567890abcdef"
+      }
+    }
+  ]
+}

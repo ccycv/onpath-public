@@ -1,0 +1,76 @@
+{
+  "compilerOptions": {
+    "allowSyntheticDefaultImports": true,
+    "declaration": true,
+    "declarationMap": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "isolatedModules": true,
+    "lib": ["ES2023"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "noUncheckedIndexedAccess": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "target": "ES2023",
+    "verbatimModuleSyntax": true
+  },
+  "files": [],
+  "references": [
+    {
+      "path": "./packages/core"
+    },
+    {
+      "path": "./packages/cli"
+    },
+    {
+      "path": "./packages/event-store"
+    },
+    {
+      "path": "./packages/detectors"
+    },
+    {
+      "path": "./packages/terminal-wrapper"
+    },
+    {
+      "path": "./packages/file-watcher"
+    },
+    {
+      "path": "./packages/daemon"
+    },
+    {
+      "path": "./packages/reporter"
+    },
+    {
+      "path": "./packages/adapters"
+    },
+    {
+      "path": "./packages/analytics"
+    },
+    {
+      "path": "./packages/mcp-server"
+    },
+    {
+      "path": "./packages/license-client"
+    },
+    {
+      "path": "./packages/detector-pack"
+    },
+    {
+      "path": "./packages/pro-loader"
+    },
+    {
+      "path": "./packages/policy-engine"
+    },
+    {
+      "path": "./packages/sync-client"
+    },
+    {
+      "path": "./packages/cloud-client"
+    },
+    {
+      "path": "./packages/ide-extension"
+    }
+  ]
+}

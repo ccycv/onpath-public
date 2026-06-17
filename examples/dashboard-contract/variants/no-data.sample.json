@@ -1,0 +1,35 @@
+{
+  "syncPreview": [],
+  "analyticsSummary": {
+    "schemaVersion": 1,
+    "generatedAt": "2026-06-06T00:20:00.000Z",
+    "privacyThreshold": 3,
+    "sourcePayloadCount": 0,
+    "retainedPayloadCount": 0,
+    "deletedSessionCount": 0,
+    "sessionsMonitored": {
+      "key": "sessions-monitored",
+      "count": 0,
+      "suppressed": true
+    },
+    "findingsByDetector": [],
+    "findingsBySeverity": [],
+    "repeatedCommandFamilies": [],
+    "policyActions": [],
+    "stuckLoopRate": {
+      "sessionCount": 0,
+      "stuckSessionCount": 0,
+      "rate": null,
+      "suppressed": true
+    },
+    "interventionsByAction": [],
+    "interventionResolutions": [],
+    "blockedSessions": {
+      "key": "blocked-sessions",
+      "count": 0,
+      "suppressed": true
+    },
+    "sessionsSavedByDetector": []
+  },
+  "supportBundle": null
+}

@@ -1,0 +1,39 @@
+{
+  "name": "@onpath/cli",
+  "version": "0.1.0-rc.2",
+  "description": "Future OnPath command entry point.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "onpath": "./dist/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "dependencies": {
+    "@onpath/adapters": "workspace:*",
+    "@onpath/analytics": "workspace:*",
+    "@onpath/cloud-client": "workspace:*",
+    "@onpath/core": "workspace:*",
+    "@onpath/daemon": "workspace:*",
+    "@onpath/detectors": "workspace:*",
+    "@onpath/event-store": "workspace:*",
+    "@onpath/file-watcher": "workspace:*",
+    "@onpath/ide-extension": "workspace:*",
+    "@onpath/license-client": "workspace:*",
+    "@onpath/policy-engine": "workspace:*",
+    "@onpath/reporter": "workspace:*",
+    "@onpath/sync-client": "workspace:*",
+    "@onpath/terminal-wrapper": "workspace:*",
+    "commander": "^15.0.0"
+  },
+  "scripts": {
+    "build": "tsc -b --pretty false",
+    "typecheck": "tsc -b --pretty false",
+    "lint": "eslint .",
+    "test": "vitest run"
+  }
+}

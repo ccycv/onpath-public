@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-06-06T00:00:00.000Z",
+  "privacyThreshold": 3,
+  "sourcePayloadCount": 12,
+  "retainedPayloadCount": 12,
+  "deletedSessionCount": 0,
+  "retentionDays": 30,
+  "sessionsMonitored": {
+    "key": "sessions-monitored",
+    "count": 4,
+    "suppressed": false
+  },
+  "findingsByDetector": [
+    {
+      "key": "repeated-failure-output",
+      "count": 4,
+      "suppressed": false
+    },
+    {
+      "key": "repeated-command",
+      "count": 3,
+      "suppressed": false
+    },
+    {
+      "key": "time-budget-exceeded",
+      "count": 1,
+      "suppressed": true
+    }
+  ],
+  "findingsBySeverity": [
+    {
+      "key": "warning",
+      "count": 7,
+      "suppressed": false
+    },
+    {
+      "key": "critical",
+      "count": 1,
+      "suppressed": true
+    }
+  ],
+  "repeatedCommandFamilies": [
+    {
+      "key": "8a6f4a03df7d26c2",
+      "commandHash": "8a6f4a03df7d26c2",
+      "count": 4,
+      "attempts": 16,
+      "suppressed": false
+    }
+  ],
+  "policyActions": [
+    {
+      "key": "warn",
+      "count": 7,
+      "suppressed": false
+    }
+  ],
+  "interventionsByAction": [
+    {
+      "key": "warn",
+      "count": 5,
+      "suppressed": false
+    },
+    {
+      "key": "block",
+      "count": 2,
+      "suppressed": true
+    }
+  ],
+  "interventionResolutions": [
+    {
+      "key": "continued",
+      "count": 5,
+      "suppressed": false
+    },
+    {
+      "key": "blocked",
+      "count": 2,
+      "suppressed": true
+    }
+  ],
+  "blockedSessions": {
+    "key": "blocked-sessions",
+    "count": 2,
+    "suppressed": true
+  },
+  "sessionsSavedByDetector": [
+    {
+      "key": "repeated-failure-output",
+      "count": 4,
+      "suppressed": false
+    },
+    {
+      "key": "repeated-command",
+      "count": 3,
+      "suppressed": false
+    }
+  ],
+  "stuckLoopRate": {
+    "sessionCount": 4,
+    "stuckSessionCount": 3,
+    "rate": 0.75,
+    "suppressed": false
+  }
+}
